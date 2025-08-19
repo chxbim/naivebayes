@@ -1,0 +1,3 @@
+D:/JetBrains CLion/STATKOM A_Kelompok 7/cmake-build-debug/CMakeFiles/STATKOM_A_Kelompok_7.dir
+D:/JetBrains CLion/STATKOM A_Kelompok 7/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/JetBrains CLion/STATKOM A_Kelompok 7/cmake-build-debug/CMakeFiles/rebuild_cache.dir
